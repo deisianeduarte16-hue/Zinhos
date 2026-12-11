@@ -1,0 +1,19 @@
+DUO QUEST — VERSÃO PREPARADA PARA INSTALAÇÃO (PWA)
+
+O projeto agora inclui manifest.webmanifest, service worker e ícones próprios.
+Isso prepara o Duo Quest para ser instalado na tela inicial como aplicativo (PWA).
+
+IMPORTANTE:
+- PWA precisa ser publicado em uma hospedagem HTTPS para instalação confiável.
+- Abrir o arquivo index.html diretamente no celular (file://) não instala o PWA.
+- Esta preparação não cria hospedagem nem sincronização entre celulares.
+- Os dados atuais continuam locais no navegador até conectarmos um backend compartilhado.
+- Para instalar depois de publicar: abrir o endereço no Chrome Android > menu ⋮ > Instalar aplicativo (ou Adicionar à tela inicial).
+
+ARQUIVOS:
+index.html                Interface do protótipo
+manifest.webmanifest      Identidade e modo de instalação
+sw.js                     Cache/offline básico
+icons/                    Ícones do aplicativo
+cloud.js                  Integração cloud experimental existente
+supabase-schema.sql       Estrutura de banco proposta anteriormente
